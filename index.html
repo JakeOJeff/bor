@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUILD ON RAILS | Agentic AI Hackathon</title>
+    <meta name="description"
+        content="Build on Rails: An Agentic AI Hackathon on a train. Combine the future of AI with the classic feel of the rails.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Satisfy&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script type="module" src="/main.js"></script>
+    <div class="vintage-overlay"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">BUILD ON <span>RAILS</span></div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#" class="btn-sm">Log In</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="accent-text">The Journey Begins</div>
+                <h1 class="hero-title">BUILD ON <br><span class="highlight">RAILS</span></h1>
+                <p class="hero-subtitle">Step into the future of Agentic AI. Experience the thrill of building models
+                    and agents while speeding through the countryside on a vintage locomotive.</p>
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary" id="registerBtn">REGISTER NOW</a>
+                    <a href="#about" class="btn-secondary">LEARN MORE</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <!-- Use a symbolic representation or an image later -->
+                <div class="train-illustration">
+                    <div class="smoke-particle"></div>
+                    <div class="smoke-particle"></div>
+                    <div class="smoke-particle"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-badge">The Concept</div>
+            <h2 class="section-title">AI in <span>Motion</span></h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">01</div>
+                    <h3>Agentic Power</h3>
+                    <p>Leverage the latest in autonomous agents and AI to solve real-world problems while on the move.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">02</div>
+                    <h3>Train Environment</h3>
+                    <p>Escape the office. Code with the rhythm of the rails and the changing vistas outside your window.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">03</div>
+                    <h3>Modern Retro</h3>
+                    <p>A hackathon that honors the classic era of travel while pioneering the next era of technology.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2 class="cta-title">Ready to depart?</h2>
+                <p class="cta-text">Tickets are limited. Grab your seat on the most innovative hackathon of the year.
+                </p>
+                <a href="#" class="btn-large">CLAIM YOUR TICKET</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">BUILD ON <span>RAILS</span></div>
+                    <p>Pioneering Agentic AI on the legendary iron roads.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#">X</a>
+                    <a href="#">GITHUB</a>
+                    <a href="#">DISCORD</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Build On Rails Hackathon. All rights reserved.</p>
+                <p class="tagline">Engineered for the future, inspired by the past.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Register button interaction
+        document.getElementById('registerBtn').addEventListener('click', function (e) {
+            e.preventDefault();
+            alert('Registration will open soon! Stay tuned.');
+        });
+    </script>
+</body>
+
+</html>
